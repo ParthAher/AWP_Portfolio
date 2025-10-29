@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Portfolio Website Project - Parth Aher</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+  body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #000814; /* Ultramarine Blue */
+    color: #90e0ef; /* Golden */
+    margin: 40px 20px;
+    line-height: 1.6;
+  }
+
+  a {
+    color: #a3f4ff;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+
+  h1 {
+    font-weight: 700;
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+    text-align: center;
+    text-shadow: 1px 1px 5px #ff9481cc;
+  }
+
+  h2 {
+    font-weight: 600;
+    font-size: 1.8rem;
+    margin: 0 0 10px 0;
+    letter-spacing: 1.1px;
+  }
+
+  /* Table-like grid container */
+  .text-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; /* 3 columns */
+    grid-auto-rows: auto;
+    max-width: 1200px;
+    margin: 0 auto 40px;
+    border-collapse: collapse;
+    border: 2px solid #90e0ef; /* Outer border */
+  }
+
+  /* Each section looks like a table cell */
+  .text-grid section {
+    border: 1px solid #90e0ef; /* Cell border */
+    padding: 20px;
+    background-color: #001233;
+    box-shadow: none;
+  }
+
+  p {
+    font-size: 1.15rem;
+    color: #caf0f8;
+    text-align: justify;
+  }
+
+  .back-link {
+    margin-top: 40px;
+    font-size: 1.2rem;
+    display: block;
+    text-align: center;
+  }
+
+  /* Image gallery with grid layout */
+  .image-gallery {
+    max-width: 900px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    justify-items: center;
+  }
+
+  .image-gallery img {
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(164, 252, 255, 0.5);
+    width: 280px;
+    height: 180px;
+    object-fit: cover;
+    transition: transform 0.4s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+  }
+  .image-gallery img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 15px 40px rgba(156, 235, 255, 0.8);
+  }
+
+  /* Responsive */
+  @media (max-width: 900px) {
+    .text-grid {
+      grid-template-columns: 1fr; /* stack vertically on small screens */
+      border: none;
+    }
+    .text-grid section {
+      border: none;
+      margin-bottom: 20px;
+      border-radius: 12px;
+      box-shadow: 0 8px 15px rgba(144, 224, 239, 0.2);
+    }
+    .image-gallery {
+      grid-template-columns: 1fr;
+    }
+    .image-gallery img {
+      width: 90vw;
+      height: auto;
+    }
+    p {
+      max-width: 95vw;
+    }
+  }
+</style>
+</head>
+<body>
+  <h1>Personal Portfolio Website</h1>
+
+  <div class="text-grid" role="table" aria-label="Project Information Table">
+    <section role="row" aria-rowindex="1">
+      <h2 role="columnheader">About This Project</h2>
+      <p role="cell">This portfolio website is a modern, responsive web application designed to showcase skills, projects, and personal information effectively and beautifully. It is built with semantic HTML, clean CSS, and interactive JavaScript to ensure both aesthetic appeal and user-friendly navigation across devices.</p>
+    </section>
+
+    <section role="row" aria-rowindex="1">
+      <h2 role="columnheader">Applications</h2>
+      <p role="cell">This portfolio serves as a personal branding tool, enabling professionals and students to present their expertise and work in an engaging format. It can be used to attract potential employers, clients, or collaborators by highlighting relevant skills, academic background, hobbies, and completed projects.</p>
+    </section>
+
+    <section role="row" aria-rowindex="1">
+      <h2 role="columnheader">Uses</h2>
+      <p role="cell">Beyond job applications, this portfolio can be a platform to share ongoing projects, document learning journeys, and maintain an up-to-date professional profile accessible anywhere. It helps build credibility, improves online presence, and can even be extended with blogs, testimonials, or downloadable resumes.</p>
+    </section>
+  </div>
+
+  <section class="image-gallery" aria-label="Portfolio preview images">
+    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="Code editor on screen" />
+    <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80" alt="Person working on laptop" />
+    <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=800&q=80" alt="Web design wireframe" />
+  </section>
+
+  <p class="back-link"><a href="portfolio.html">← Back to Portfolio</a></p>
+</body>
+</html>

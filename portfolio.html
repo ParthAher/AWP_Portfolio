@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Portfolio - Parth Aher</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+  body {
+    margin: 0;
+    background: #90e0ef; /* Ultramarine Blue */
+    font-family: 'Montserrat', sans-serif;
+    color: #ffd700; /* Golden */
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  a {
+    color: #ffcc00; /* Slightly lighter gold */
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+  }
+  a:hover {
+    color: #fff176; /* Pale golden */
+    text-decoration: underline;
+  }
+
+  /* Container */
+  .container {
+    max-width: 900px;
+    background: #000814; /* Dark golden brown */
+    margin: 40px auto;
+    border-radius: 18px;
+    box-shadow: 0 14px 30px rgba(255, 215, 0, 0.8);
+    padding: 40px 50px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .container:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 25px 50px rgba(255, 215, 0, 1);
+  }
+
+  /* Header */
+  header {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  header img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #ffd700; /* Gold border */
+    box-shadow: 0 6px 18px rgba(255, 215, 0, 0.5);
+    transition: transform 0.4s ease;
+  }
+  header img:hover {
+    transform: scale(1.1);
+  }
+  header h1 {
+    margin: 20px 0 6px;
+    font-weight: 700;
+    font-size: 3rem;
+    color: #ffec8b; /* Light golden */
+    letter-spacing: 1.2px;
+  }
+  header h2 {
+    font-weight: 500;
+    font-size: 1.5rem;
+    color: #ffdf00;
+    letter-spacing: 1.4px;
+  }
+
+  /* Section styles */
+  section {
+    margin-bottom: 45px;
+  }
+  section h3 {
+    font-weight: 700;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #ffd700; /* Golden underline */
+    padding-bottom: 6px;
+    color: #ffd700;
+    letter-spacing: 1.1px;
+  }
+
+  /* Biodata Table */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 1.1rem;
+    color: #fff3b0;
+  }
+  td.label {
+    font-weight: 600;
+    width: 35%;
+    padding: 12px 10px;
+    background: #4b3a00;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    border-right: 3px solid #ffd700;
+    vertical-align: top;
+  }
+  td.value {
+    padding: 12px 15px;
+    border-bottom: 2px solid #5c4900;
+  }
+
+  /* Skills */
+  .skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 1.1rem;
+  }
+  .skill {
+    background: #7f6600;
+    color: #fff3b0;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: 600;
+    box-shadow: inset 0 0 6px rgba(255, 215, 0, 0.6);
+    user-select: none;
+    transition: background-color 0.3s ease;
+  }
+  .skill:hover {
+    background: #ffd700;
+    color: #3c2f00;
+    cursor: default;
+  }
+
+  /* Projects */
+  .project {
+    background: #5c4900;
+    padding: 20px 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 18px rgba(255, 215, 0, 0.25);
+    transition: box-shadow 0.3s ease;
+  }
+  .project:hover {
+    box-shadow: 0 14px 28px rgba(255, 215, 0, 0.5);
+  }
+  .project h4 {
+    margin: 0 0 10px;
+    color: #fff3b0;
+    font-weight: 700;
+  }
+  .project p {
+    margin: 0;
+    color: #fff3b0;
+  }
+  .project a {
+    display: inline-block;
+    margin-top: 8px;
+    color: #ffd700;
+    font-weight: 600;
+  }
+  .project a:hover {
+    text-decoration: underline;
+  }
+
+  /* Features Section */
+  #features {
+    margin-bottom: 45px;
+  }
+  #features a {
+    cursor: pointer;
+    transition: color 0.3s ease;
+  }
+  #features a:hover {
+    color: #fff176;
+    text-decoration: none;
+  }
+
+  /* Contact */
+  .contact-info {
+    font-size: 1.1rem;
+    color: #fff3b0;
+  }
+  .contact-info a.email-link {
+    font-weight: 700;
+    color: #ffd700;
+  }
+
+  /* Responsive */
+  @media (max-width: 650px) {
+    .container {
+      padding: 30px 25px;
+      margin: 20px;
+    }
+    header h1 {
+      font-size: 2.4rem;
+    }
+    header h2 {
+      font-size: 1.2rem;
+    }
+    .skills-list {
+      justify-content: center;
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header id="header">
+      <img src="https://media.istockphoto.com/id/480496478/photo/hong-kong-central-district-at-night.jpg?s=612x612&w=0&k=20&c=-eUEtqjiZa7iicdmD7SOuuCKzkmgY2LXbN3LYTyZDOo=" alt="Parth Aher's Photo" />
+      <h1>Parth Aher</h1>
+      <h2>Computer Science Engineer | AI Enthusiast</h2>
+    </header>
+
+    <section id="about">
+      <h3>About Me</h3>
+      <p>I'm a T.Y. Computer Science Engineering student passionate about Artificial Intelligence and Machine Learning. I love coding, playing cricket, and listening to music. My dream is to become a leading AI researcher.</p>
+    </section>
+
+    <section id="biodata">
+      <h3>Biodata</h3>
+      <table>
+        <tr><td class="label">Age</td><td class="value">20 years</td></tr>
+        <tr><td class="label">Birthday</td><td class="value">15th October 2005</td></tr>
+        <tr><td class="label">Height</td><td class="value">5'8" (173 cm)</td></tr>
+        <tr><td class="label">Weight</td><td class="value">68 kg</td></tr>
+        <tr><td class="label">Academic Stream</td><td class="value">Engineering - Computer Science</td></tr>
+        <tr><td class="label">University</td><td class="value">PCU (P. C. University)</td></tr>
+        <tr><td class="label">Marks (Latest Semester)</td><td class="value">75%</td></tr>
+        <tr><td class="label">Hobbies</td><td class="value">Coding, Playing Cricket, Listening to Music</td></tr>
+        <tr><td class="label">Passion</td><td class="value">Artificial Intelligence and Machine Learning</td></tr>
+        <tr><td class="label">Dream</td><td class="value">To become a leading AI researcher</td></tr>
+        <tr><td class="label">Contact Email</td><td class="value"><a href="mailto:ty.student123@pcu.edu" class="email-link">ty.student123@pcu.edu</a></td></tr>
+      </table>
+    </section>
+
+    <section id="skills">
+      <h3>Skills</h3>
+      <div class="skills-list">
+        <span class="skill">JavaScript</span>
+        <span class="skill">Python</span>
+        <span class="skill">Machine Learning</span>
+        <span class="skill">Data Structures</span>
+        <span class="skill">React.js</span>
+        <span class="skill">Node.js</span>
+      </div>
+    </section>
+    <a href="academifc.html" 
+   style="
+     display: inline-block; 
+     margin-top: 15px; 
+     padding: 8px 16px; 
+     font-weight: bold; 
+     color: #ffd700; 
+     text-decoration: none; 
+     border: 2px solid #ffd700; 
+     border-radius: 8px;
+     transition: background-color 0.3s ease, color 0.3s ease;
+   "
+   onmouseover="this.style.backgroundColor='#ffd700'; this.style.color='#151515';"
+   onmouseout="this.style.backgroundColor='transparent'; this.style.color='#ffd700';"
+>
+  📚 Academic Details
+</a>
+
+
+    
+
+    <section id="projects">
+      <h3>Projects</h3>
+      <div class="project">
+        <h4>AI Chatbot</h4>
+        <p>A conversational AI chatbot built using Python and NLP techniques.</p>
+        <a href="project-ai-chatbot.html" target="_blank" rel="noopener noreferrer">View Project</a>
+      </div>
+      <div class="project">
+        <h4>Personal Portfolio Website</h4>
+        <p>Responsive portfolio website created with HTML, CSS, and JavaScript.</p>
+        <a href="project-portfolio.html" target="_blank" rel="noopener noreferrer">View Project</a>
+      </div>
+    </section>
+
+   <section id="features">
+  <h3>Features</h3>
+  <table>
+    <tr>
+      <th style="color:#ffd700; padding: 10px; text-align: left;">Feature</th>
+      <th style="color:#ffd700; padding: 10px; text-align: left;">Description</th>
+      <th style="color:#ffd700; padding: 10px; text-align: left;">Image</th>
+    </tr>
+    <tr>
+      <td style="color:#fff3b0; padding: 12px;">Responsive Design</td>
+      <td style="color:#fff3b0; padding: 12px;">Adapts beautifully to different screen sizes, from phones to desktops.</td>
+      <td style="padding: 12px;">
+        <!-- Add image for Responsive Design below -->
+         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTL1VLN8VV1djiNgJPS4UOKGuI8u8hGXiOLKg&s" alt="Responsive Design" width="120"> 
+      </td>
+    </tr>
+    <tr>
+      <td style="color:#fff3b0; padding: 12px;">AI Project Integration</td>
+      <td style="color:#fff3b0; padding: 12px;">Showcases a working AI chatbot built using NLP and Python.</td>
+      <td style="padding: 12px;">
+        <!-- Add image for AI Project below -->
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcUsq1bkADSvRGRfoGeVOg9RLZk6HLLmz_TQ&s" alt="AI Chatbot Project" width="120"> 
+      </td>
+    </tr>
+    <tr>
+      <td style="color:#fff3b0; padding: 12px;">Smooth Animations</td>
+      <td style="color:#fff3b0; padding: 12px;">Hover and transition effects make the site feel alive and interactive.</td>
+      <td style="padding: 12px;">
+        <!-- Add image showing animation below -->
+         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS75PzQ4UbuNFdSv0yI8hmpaWDlaf10Wvea_A&s" alt="Smooth Animations" width="120"> 
+      </td>
+    </tr>
+    <tr>
+      <td style="color:#fff3b0; padding: 12px;">Dark Themed UI</td>
+      <td style="color:#fff3b0; padding: 12px;">Eye-friendly dark mode with golden highlights for a premium feel.</td>
+      <td style="padding: 12px;">
+        <!-- Add image showing dark UI below -->
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeIiNRBqqyVeBt-OEgCbzMVfUpip3P846agw&s" alt="Dark Theme UI" width="120"> 
+      </td>
+    </tr>
+  </table>
+  <a href="#header" style="font-weight: 700; color: #ffd700; display: inline-block; margin-top: 20px; text-decoration: underline;">Back to Top</a>
+</section>
+
+  </div>
+</body>
+</html>

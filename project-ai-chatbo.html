@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Portfolio Showcase - Parth Aher</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+  body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #1e1f26; /* Dark Slate */
+    color: #e0f7fa; /* Light Cyan */
+    margin: 30px 20px;
+    line-height: 1.7;
+  }
+
+  a {
+    color: #ffb6b9;
+    text-decoration: none;
+    font-weight: 600;
+  }
+
+  a:hover {
+    text-decoration: underline dotted;
+  }
+
+  h1 {
+    font-weight: 700;
+    font-size: 2.6rem;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #66dffd;
+    text-shadow: 1px 1px 3px rgba(255, 182, 193, 0.3);
+  }
+
+  h2 {
+    font-weight: 600;
+    font-size: 1.7rem;
+    margin: 0 0 12px;
+    color: #f9f9f9;
+  }
+
+  p {
+    font-size: 1.15rem;
+    color: #d2f1f9;
+    text-align: justify;
+  }
+
+  .back-link {
+    margin-top: 50px;
+    font-size: 1.1rem;
+    display: block;
+    text-align: center;
+  }
+
+  /* Grid container for text sections */
+  .text-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columns */
+    gap: 24px;
+    max-width: 960px;
+    margin: 0 auto 40px;
+    border: 2px solid #00f0b5; /* Outer border */
+    border-radius: 10px;
+  }
+
+  /* Each grid item styled like a table cell */
+  .text-grid section {
+    background-color: #2c2d38;
+    padding: 20px 25px;
+    border: 1.5px solid #00f0b5; /* Cell borders */
+    border-radius: 6px;
+    box-sizing: border-box;
+  }
+
+  /* Section heading with left border */
+  .text-grid h2 {
+    border-left: 6px solid #00f0b5;
+    padding-left: 14px;
+    margin-bottom: 12px;
+  }
+
+  /* Image gallery */
+  .image-gallery {
+    max-width: 960px;
+    margin: 35px auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+    justify-content: center;
+  }
+
+  .image-gallery img {
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgba(0, 240, 181, 0.35);
+    width: 270px;
+    height: 170px;
+    object-fit: cover;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+  }
+
+  .image-gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 30px rgba(255, 182, 193, 0.6);
+  }
+
+  /* Responsive */
+  @media (max-width: 900px) {
+    .text-grid {
+      grid-template-columns: 1fr; /* stack vertically */
+      border: none;
+    }
+    .text-grid section {
+      border: none;
+      margin-bottom: 20px;
+      border-radius: 12px;
+      background-color: #2c2d38;
+      box-shadow: 0 8px 15px rgba(0, 240, 181, 0.3);
+    }
+  }
+
+  @media (max-width: 650px) {
+    .image-gallery {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .image-gallery img {
+      width: 92vw;
+      height: auto;
+    }
+
+    p {
+      max-width: 95vw;
+    }
+  }
+</style>
+</head>
+<body>
+  <h1>Showcase Portfolio Website</h1>
+
+  <div class="text-grid">
+    <section>
+      <h2>Project Overview</h2>
+      <p>This portfolio is designed as a sleek and responsive web application that highlights personal and professional achievements. It’s built with clean HTML, CSS, and a bit of JavaScript for interactions — fully adaptable across screen sizes.</p>
+    </section>
+
+    <section>
+      <h2>Purpose</h2>
+      <p>Whether you're a student, freelancer, or full-time developer, this type of portfolio helps you express your brand, attract collaborators, or secure job opportunities. It showcases your skills, story, and standout work in one place.</p>
+    </section>
+
+    <section>
+      <h2>Benefits</h2>
+      <p>Beyond resumes, this site provides a platform for long-term self-representation. You can continuously update your progress, host blogs, share downloadable assets, and create a professional online identity that's always accessible.</p>
+    </section>
+  </div>
+
+  <section class="image-gallery" aria-label="Portfolio image previews">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv-V4ODpsLqC96pwTo_QhSY8g8RAUsjnzQdA&s" alt="Code editor on screen" />
+    <img src="https://img.freepik.com/premium-photo/space-galaxy-abstract-background-generative-ai_887552-7229.jpg" alt="Person working on laptop" />
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRn86pVJC_Vb_FmgI8t3x49YVW176x7inE3vg&s" alt="Web design wireframe" />
+  </section>
+
+  <p class="back-link"><a href="portfolio.html">← Return to Portfolio</a></p>
+</body>
+</html>

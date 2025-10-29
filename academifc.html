@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Academic Details - Parth Aher</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+  body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #1e1f26;
+    color: #e0f7fa;
+    margin: 30px 20px;
+    line-height: 1.7;
+  }
+
+  a {
+    color: #ffb6b9;
+    text-decoration: none;
+    font-weight: 600;
+  }
+
+  a:hover {
+    text-decoration: underline dotted;
+  }
+
+  h1 {
+    font-weight: 700;
+    font-size: 2.8rem;
+    margin-bottom: 40px;
+    text-align: center;
+    color: #66dffd;
+    text-shadow: 1px 1px 3px rgba(255, 182, 193, 0.3);
+  }
+
+  h2 {
+    font-weight: 600;
+    font-size: 2rem;
+    margin: 40px 0 20px;
+    border-left: 8px solid #00f0b5;
+    padding-left: 16px;
+    color: #f9f9f9;
+  }
+
+  p {
+    font-size: 1.15rem;
+    max-width: 900px;
+    margin: 12px auto 30px;
+    color: #d2f1f9;
+    text-align: justify;
+  }
+
+  /* Table styling */
+  table {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto 50px;
+    border-collapse: collapse;
+    background-color: #2c2d38;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0, 240, 181, 0.35);
+  }
+
+  thead {
+    background-color: #00f0b5;
+    color: #1e1f26;
+  }
+
+  th, td {
+    padding: 14px 18px;
+    text-align: center;
+    border-bottom: 1.5px solid #00f0b5;
+  }
+
+  tbody tr:hover {
+    background-color: #393a46;
+  }
+
+  th:first-child, td:first-child {
+    text-align: left;
+  }
+
+  /* Summary row */
+  .summary-row {
+    font-weight: 700;
+    background-color: #00f0b5;
+    color: #1e1f26;
+  }
+
+  /* Additional info */
+  .additional-info {
+    max-width: 900px;
+    margin: 0 auto 60px;
+    background-color: #2c2d38;
+    padding: 30px 40px;
+    border-radius: 14px;
+    border: 2px solid #00f0b5;
+    box-sizing: border-box;
+  }
+
+  .additional-info h3 {
+    font-weight: 600;
+    font-size: 1.5rem;
+    margin-bottom: 16px;
+    color: #00f0b5;
+  }
+
+  .additional-info ul {
+    list-style-type: disc;
+    margin-left: 25px;
+    color: #d2f1f9;
+    font-size: 1.1rem;
+  }
+
+  .back-link {
+    margin-top: 60px;
+    font-size: 1.2rem;
+    display: block;
+    text-align: center;
+  }
+
+  /* Responsive adjustments */
+  @media (max-width: 950px) {
+    p, table, .additional-info {
+      max-width: 95vw;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    th, td {
+      padding: 10px 8px;
+      font-size: 0.9rem;
+    }
+  }
+
+  @media (max-width: 600px) {
+    table {
+      font-size: 0.85rem;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <h1>Academic Details</h1>
+
+  <section>
+    <h2>Semester-wise Results</h2>
+    <p>The following tables detail the subjects, credits, and grades achieved for each semester of my degree program. The SGPA for each semester is also provided for academic performance tracking.</p>
+
+    <!-- Semester 1 -->
+    <table aria-label="Semester 1 Results">
+      <thead>
+        <tr>
+          <th>Subject</th>
+          <th>Credits</th>
+          <th>Grade</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Mathematics I</td><td>4</td><td>A</td></tr>
+        <tr><td>Physics</td><td>4</td><td>B+</td></tr>
+        <tr><td>Introduction to Programming</td><td>3</td><td>A</td></tr>
+        <tr><td>Engineering Mechanics</td><td>3</td><td>B</td></tr>
+        <tr><td>Environmental Studies</td><td>2</td><td>A</td></tr>
+        <tr class="summary-row"><td>SGPA</td><td colspan="2">8.5</td></tr>
+      </tbody>
+    </table>
+
+    <!-- Semester 2 -->
+    <table aria-label="Semester 2 Results">
+      <thead>
+        <tr>
+          <th>Subject</th>
+          <th>Credits</th>
+          <th>Grade</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Mathematics II</td><td>4</td><td>A-</td></tr>
+        <tr><td>Chemistry</td><td>4</td><td>B+</td></tr>
+        <tr><td>Data Structures</td><td>3</td><td>A</td></tr>
+        <tr><td>Basic Electrical Engineering</td><td>3</td><td>B+</td></tr>
+        <tr><td>Communication Skills</td><td>2</td><td>A</td></tr>
+        <tr class="summary-row"><td>SGPA</td><td colspan="2">8.7</td></tr>
+      </tbody>
+    </table>
+
+    <!-- Semester 3 -->
+    <table aria-label="Semester 3 Results">
+      <thead>
+        <tr>
+          <th>Subject</th>
+          <th>Credits</th>
+          <th>Grade</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Discrete Mathematics</td><td>4</td><td>A</td></tr>
+        <tr><td>Object Oriented Programming</td><td>3</td><td>A</td></tr>
+        <tr><td>Database Management Systems</td><td>3</td><td>A-</td></tr>
+        <tr><td>Digital Electronics</td><td>3</td><td>B+</td></tr>
+        <tr><td>Data Structures Lab</td><td>2</td><td>A</td></tr>
+        <tr class="summary-row"><td>SGPA</td><td colspan="2">8.9</td></tr>
+      </tbody>
+    </table>
+
+    <!-- Semester 4 -->
+    <table aria-label="Semester 4 Results">
+      <thead>
+        <tr>
+          <th>Subject</th>
+          <th>Credits</th>
+          <th>Grade</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Operating Systems</td><td>4</td><td>A</td></tr>
+        <tr><td>Computer Networks</td><td>4</td><td>A-</td></tr>
+        <tr><td>Software Engineering</td><td>3</td><td>A</td></tr>
+        <tr><td>Theory of Computation</td><td>3</td><td>B+</td></tr>
+        <tr><td>Web Development Lab</td><td>2</td><td>A</td></tr>
+        <tr class="summary-row"><td>SGPA</td><td colspan="2">9.0</td></tr>
+      </tbody>
+    </table>
+
+    <!-- Semester 5 -->
+    <table aria-label="Semester 5 Results">
+      <thead>
+        <tr>
+          <th>Subject</th>
+          <th>Credits</th>
+          <th>Grade</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Artificial Intelligence</td><td>4</td><td>A</td></tr>
+        <tr><td>Machine Learning</td><td>4</td><td>A</td></tr>
+        <tr><td>Database Security</td><td>3</td><td>A-</td></tr>
+        <tr><td>Mobile App Development</td><td>3</td><td>A</td></tr>
+        <tr><td>Project Management</td><td>2</td><td>A</td></tr>
+        <tr class="summary-row"><td>SGPA</td><td colspan="2">9.2</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="additional-info" aria-label="Additional Academic Information">
+    <h2>Additional Academic Information</h2>
+
+    <h3>University Details</h3>
+    <p><strong>Institution:</strong> XYZ University</p>
+    <p><strong>Degree Program:</strong> Bachelor of Technology in Computer Science</p>
+    <p><strong>Duration:</strong> 2019 - 2024</p>
+
+    <h3>Achievements & Honors</h3>
+    <ul>
+      <li>Dean's List for Academic Excellence (2020, 2021, 2022)</li>
+      <li>President, Coding and Robotics Club (2021 - 2023)</li>
+      <li>Published Research Paper on Artificial Intelligence in IEEE Journal</li>
+      <li>Winner of National Hackathon 2022</li>
+    </ul>
+
+    <h3>Skills & Certifications</h3>
+    <ul>
+      <li>Proficient in Java, Python, C++, and JavaScript</li>
+      <li>AWS Certified Developer - Associate</li>
+      <li>Certified Scrum Master</li>
+      <li>Familiar with Agile and DevOps methodologies</li>
+    </ul>
+
+    <h3>Projects & Internships</h3>
+    <ul>
+      <li>Summer Internship at ABC Tech - Developed a cloud-based data analytics platform</li>
+      <li>Final Year Project: Machine Learning-based Predictive Maintenance System</li>
+      <li>Open Source Contributor to XYZ GitHub Repository (focus on backend APIs)</li>
+    </ul>
+  </section>
+
+  <p class="back-link"><a href="portfolio.html">← Back to Portfolio</a></p>
+
+</body>
+</html>
